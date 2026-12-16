@@ -8,7 +8,7 @@
 
 [**Download vaguedustin-wot-mods.exe**](https://github.com/VagueDustin/wot-mod-manager/releases/latest/download/vaguedustin-wot-mods.exe) · Windows 10 and 11 · free
 
-<img src="art/window.png" alt="The VagueDustin's WoT Mods window: five mods with tick boxes, the game folder at the top and the install buttons at the bottom" width="720">
+<img src="art/window.png" alt="The VagueDustin's WoT Mods window: six mods with tick boxes, the game folder at the top and the install buttons at the bottom" width="720">
 
 </div>
 
@@ -21,6 +21,7 @@ Tick the mods you want and press **Install**, or **Install then close** if that 
 | [NextGen Minimap](https://github.com/VagueDustin/wot-nextgen-minimap) | A battle minimap with names and health, last seen positions and live front lines. HD maps are optional |
 | [NextGen Reticle](https://github.com/VagueDustin/wot-nextgen-reticle) | An animated crosshair with reload, chance to penetrate and damage rolls on the aim point |
 | [NextGen Battle Tracker](https://github.com/VagueDustin/wot-nextgen-battle-tracker) | Both teams' health, the score and every tank by class |
+| [Exact Sensitivity](https://github.com/VagueDustin/wot-exact-sensitivity) | Type your mouse sensitivity as a number, with a box that converts Arcade Aim to and from CS2 |
 | [Hollow Bell](https://github.com/VagueDustin/wot-hollow-bell) | A crew voice that reacts to your battle |
 | [Sergeant Biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit) | My other crew voice: a loud little shiba sergeant |
 
